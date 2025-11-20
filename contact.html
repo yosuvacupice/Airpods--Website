@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airpods Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/image 64.png" alt="Logo">
+                <h2>airnew</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html" class="header_link_active"><span>Contact Us</span></a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="header_part_2_bottom" id="header-placeholder-change">
+                    <input type="text" placeholder="Search">
+                    <i class="fa-solid fa-magnifying-glass" onclick="window.location.href='earband.html'"></i>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Clem Onojeghuo.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Account Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>🛒 Sales & Offers Notifications</h3>
+                    <h3>🔥 Big Offer: Grab your AirPad today with up to 30% OFF!</h3>
+                    <h3>🕒 Hurry! Limited-time deal on AirPad products.</h3>
+                    <h3>🛍 Your cart is waiting – don’t miss out on your AirPad.</h3>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== CONTACT SECTION 1 ==================== -->
+    <div class="contact_section_1">
+        <h2>Contact us</h2>
+        <div class="contact_section_1_container">
+            <div class="contact_section_1_top">
+                <div class="contact_section_top_left">
+                    <img src="assets/image 101.png" alt="Contact section top left image">
+                </div>
+                <div class="contact_section_top_right">
+                    <p>Have questions about AirPad? Need support or want to partner with us? Our team is ready to assist you anytime.</p>
+                </div>
+            </div>
+            <div class="contact_section_1_bottom">
+                <p>We’re here to help you with your product needs, questions, or special requests. Whether you're tracking an order, 
+                    need help choosing the perfect Airpads, or want something custom-made — we’d love to hear from you!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== CONTACT SECTION 2 ==================== -->
+    <div class="contact_section_2_container">
+        <div class="contact_section_2_left">
+            <div>
+                <h2>Phone Support:<i class="fa-solid fa-phone-volume"></i></h2>
+                <p>+91 98765 43210 (Mon–Sat, 9 AM – 7 PM IST)</p>
+            </div>
+            <div>
+                <h2>Email Support:<i class="ri-mail-unread-fill"></i></h2>
+                <p>support@airpad.com (For product queries & help)</p>
+                <p>business@airpad.com (For partnerships & collaborations)</p>
+            </div>
+            <div>
+                <h2>Follow on :</h2>
+                <div class="contact_section_2_social">
+                    <div>
+                        <i class="fa-brands fa-facebook" style="color: #1f88ff;"></i>
+                        <h3>[Facebook]</h3>
+                    </div>
+                    <div>
+                        <i class="fa-brands fa-square-instagram" style="color: #cc39a3;"></i>
+                        <h3>[Instagram]</h3>
+                    </div>
+                    <div>
+                        <i class="fa-brands fa-square-twitter" style="color: #0d93e9;"></i>
+                        <h3>[Twitter]</h3>
+                    </div>
+                    <div>
+                        <i class="fa-brands fa-youtube" style="color: #ff0000;"></i>
+                        <h3>[YouTube]</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact_section_2_right">
+            <div>
+                <h2>Name</h2>
+                <input type="text" class="contact_placeholder" placeholder="">
+            </div>
+            <div>
+                <h2>Email</h2>
+                <input type="email" class="contact_placeholder" placeholder="">
+            </div>
+            <div>
+                <h2>Message</h2>
+                <textarea rows="2" class="contact_placeholder" placeholder=""></textarea>
+            </div>
+            <div>
+                <button>SEND</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <img src="assets/image 64.png" alt="Logo">
+                <h2>airnew</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Policy</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Airnew@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 airnew. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ==================== -->
+    <script>
+        // HEADER IMAGE POPUP
+        const header_image = document.getElementById("header-img");
+        const header_image_popup_container = document.getElementById("header-image-popup");
+        header_image.addEventListener("click", function() {
+        if(header_image_popup_container.style.display === "none" || header_image_popup_container.style.display === "") {
+            header_image_popup_container.style.display = "block";
+            const rect = header_image.getBoundingClientRect();
+            header_image_popup_container.style.top = rect.bottom + "px";
+            header_image_popup_container.style.left = rect.left + "px";
+        } else {
+            header_image_popup_container.style.display = "none";
+        }
+        });
+
+        // HEADER PLACEHOLDER CHANGE
+        document.addEventListener("DOMContentLoaded", function () {
+        const searchBox = document.querySelector("#header-placeholder-change input");
+        if (searchBox) {
+            const container = document.querySelector("#header-placeholder-change");
+            container.addEventListener("click", function () {
+            setTimeout(() => {
+                searchBox.placeholder = "Airpad Pro Earband";
+            }, 1000);
+            });
+        }
+        });
+
+
+        // HEADER ICON
+        document.addEventListener("DOMContentLoaded", function() {
+        const header_icon = document.getElementById("header-icon");
+        const header_container = document.getElementById("header-icon-container");
+        const header_closeBtn = document.getElementById("header-icon-container-close-btn");
+        header_icon.addEventListener("click", function() {
+            header_container.style.display = "block";
+        });
+        header_closeBtn.addEventListener("click", function() {
+            header_container.style.display = "none";
+        });
+        });
+
+        // INPUT CHANGE
+        const contactFields = document.querySelectorAll(".contact_placeholder");
+        const placeholders = [
+            "David Johnson",
+            "David@gmail.com",
+            "Please update my airpad delivery status Trouble to findout my side"
+        ];
+        contactFields.forEach((field, index) => {
+            field.addEventListener("click", () => {
+                setTimeout(() => {
+                    field.placeholder = placeholders[index];
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>

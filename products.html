@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airpods Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/image 64.png" alt="Logo">
+                <h2>airnew</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="products.html" class="header_link_active"><span>Products</span></a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="header_part_2_bottom" id="header-placeholder-change">
+                    <input type="text" placeholder="Search">
+                    <i class="fa-solid fa-magnifying-glass" onclick="window.location.href='earband.html'"></i>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Clem Onojeghuo.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Account Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>🛒 Sales & Offers Notifications</h3>
+                    <h3>🔥 Big Offer: Grab your AirPad today with up to 30% OFF!</h3>
+                    <h3>🕒 Hurry! Limited-time deal on AirPad products.</h3>
+                    <h3>🛍 Your cart is waiting – don’t miss out on your AirPad.</h3>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== PRODUCTS SECTION 1 ==================== -->
+    <div class="products_section_1_container">
+        <div>
+            <img src="assets/image 75.png" alt="Products Section 1 Image 1">
+        </div>
+        <div>
+            <img src="assets/image 76.png" alt="Products Section 1 Image 2">
+        </div>
+    </div>
+
+    <!-- ====================== PRODUCTS SECTION 2 ==================== -->
+    <div class="products_section_2">
+        <h2>Categories</h2>
+        <h3 id="open-products-2-container">Filter Section<i class="ri-arrow-down-s-line"></i></h3>
+        <div class="products_section_2_container" id="products-2-container">
+            <div class="products_section_2_content">
+                <h2>Product type</h2>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>Earband</h3>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>Wired Airpad</h3>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>Wireless Airpad</h3>
+                </div>
+            </div>
+            <div class="products_section_2_content">
+                <h2>Price range</h2>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>$ 20 - $ 30</h3>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>$ 30 - $ 40</h3>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>$ 40 - $ 60</h3>
+                </div>
+            </div>
+            <div class="products_section_2_content">
+                <h2>Choose brand</h2>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>Air pad 3rd generation Earband</h3>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>Airpad Pro Max Wired Band</h3>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio">
+                    </div>
+                    <h3>Max wireless airpod</h3>
+                </div>
+            </div>
+            <div class="products_section_2_content">
+                <button onclick="window.location.href='earband.html'">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== PRODUCTS SECTION 3 ==================== -->
+    <div class="products_section_3_container">
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad 3rd Generation</h3>
+            <img src="assets/image 74.png" alt="Airpad 3rd Generation">
+            <p>$43</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card" onclick="window.location.href='earband.html'">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad Max</h3>
+            <img src="assets/image 78.png" alt="Airpad Max">
+            <p>$35</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad Max Pro</h3>
+            <img src="assets/image 79.png" alt="Airpad Max Pro">
+            <p>$50</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad 3rd Generation</h3>
+            <img src="assets/image 80.png" alt="Airpad 3rd Generation">
+            <p>$43</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad Max</h3>
+            <img src="assets/image 81.png" alt="Airpad Max">
+            <p>$35</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad Max Pro</h3>
+            <img src="assets/image 82.png" alt="Airpad Max Pro">
+            <p>$50</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad 3rd Generation</h3>
+            <img src="assets/image 83.png" alt="Airpad 3rd Generation">
+            <p>$43</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad Max</h3>
+            <img src="assets/image 84.png" alt="Airpad Max">
+            <p>$35</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+        <div class="products_section_3_card">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>25% Big Offer Coming Soon</h2>
+            <h3>Airpad Max Pro</h3>
+            <img src="assets/image 85.png" alt="Airpad Max Pro">
+            <p>$50</p>
+            <div class="products_section_3_card_flex">
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <button onclick="window.location.href='cart.html'">Buy Now</button>
+                <img src="assets/Group 30993.png" alt="Products Section 3 Card Profile Image">
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <img src="assets/image 64.png" alt="Logo">
+                <h2>airnew</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Policy</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Airnew@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 airnew. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
